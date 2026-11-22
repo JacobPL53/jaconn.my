@@ -1,0 +1,7 @@
+logging in to database is being used in following files:
+/create-account/create.php - check for errors and if there are none, add the account to database
+/forum/index.php - display random posts on the page
+/forum/post-a-post.php - check for errors and if there are none, add the post to database
+/forum/search.php - search for posts matching the query
+/login/login.php - check for errors and if there are none, log in the user
+/post/index.php - get post info to display
