@@ -1,6 +1,4 @@
 .env
 .env.*
-!.env.example
-/private/
-**/private/
-**/private/**
+private/**
+private
