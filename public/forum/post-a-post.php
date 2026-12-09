@@ -1,12 +1,9 @@
-<?php if(!isset($_COOKIE['username'])) { header('Location: http://login.jaconn.my'); }
+<?php if(!isset($_COOKIE['username'])) { header('Location: https://jaconn.my/login'); }
 session_start();
 
 # CREATING A POST HANDLING
 
-$server = getenv('DB_HOST');
-$name = getenv('DB_USER');
-$pass = getenv('DB_PASS');
-$db = getenv('DB_NAME');
+require("../../private/credentials.php");
 
 
 $connection = new mysqli($server, $name, $pass, $db);
@@ -19,7 +16,7 @@ $title = htmlentities($_POST['title']);
 $text = $_POST['text'];//htmlentities($_POST['text']);
 
 $find = "SELECT * FROM `posts` WHERE author_id='$user_id'  AND title='$title'";
-$post = "INSERT INTO `posts`(`id`, `author_id`, `author_name`, `title`, `formated_text`, `image`) VALUES (NULL, '$user_id','$username','$title','$text',$image)";
+$post = "INSERT INTO `posts`(`id`, `author_id`, `title`, `formated_text`, `image`, `created`) VALUES (NULL, '$user_id', '$title', '$text', $image, NOW())";
 
 if(mysqli_num_rows(mysqli_query($connection, $find)) == 0)
 {
@@ -28,12 +25,12 @@ if(mysqli_num_rows(mysqli_query($connection, $find)) == 0)
     if($id = mysqli_fetch_assoc($connection -> query($find)))
     {
         $_SESSION["id"]=$id["id"];
-        header('Location: http://forum.jaconn.my?posted=2');
+        header('Location: https://jaconn.my/forum?posted=2');
     }
 }
 else
 {
     $_SESSION['title'] = $title;
-    header('Location: http://forum.jaconn.my?posted=1');
+    header('Location: https://jaconn.my/forum?posted=1');
 }
 ?>		

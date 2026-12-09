@@ -1,6 +1,6 @@
-<?php if(isset($_COOKIE['username'])) { header('Location: http://jaconn.my'); }
+<?php if(isset($_COOKIE['username'])) { header('Location: https://jaconn.my'); }
 
-# LOGIN WEBSITE
+# LOGIN PAGE
 
 session_start(); ?>
 <!DOCTYPE html>
@@ -8,8 +8,8 @@ session_start(); ?>
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jaconn</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Log in</title>
+    <link rel="stylesheet" href="https://jaconn.my/style.css">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
 </head>
 <body>
@@ -24,12 +24,12 @@ if(!isset($_GET['error']) || $_GET['error'] != 2)  $error2 = '';
 ?>
 <nav>
     <div class="nav">
-        <a class="nav" href="http://jaconn.my">
+        <a class="nav" href="https://jaconn.my">
             Home Page
         </a>
     </div>
     <div class="nav">
-        <a class="nav" href="http://forum.jaconn.my">
+        <a class="nav" href="https://jaconn.my/forum">
             Forum
         </a>
     </div>
@@ -39,12 +39,12 @@ if(!isset($_GET['error']) || $_GET['error'] != 2)  $error2 = '';
         </a>
     </div>
     <div id="login">
-        <a href="http://login.jaconn.my">
+        <a href="https://jaconn.my/login">
             Log in
         </a>
     </div>
     </nav>
-    <div id="login-window">
+    <div id="form-window">
         Log in<br>
         <div class="input-error"></div>
         <form method="post" action="login.php">
@@ -58,7 +58,7 @@ if(!isset($_GET['error']) || $_GET['error'] != 2)  $error2 = '';
             </div>
             <input id="submit" type="submit" value="Log in">
         </form>
-        <div id="create-account"><a href="http://create-account.jaconn.my">Create a free account!</a></div>  
+        <div id="instead"><a href="https://jaconn.my/create-account">Create a free account!</a></div>  
     </div>
 <script>
 //history.replaceState({}, "", location.pathname);

@@ -1,13 +1,10 @@
-<?php if(isset($_COOKIE['username'])) { header('Location: http://jaconn.my'); }
-
-# LOGIN HANDLING
+<?php if(isset($_COOKIE['username'])) { header('Location: https://jaconn.my'); }
 
 session_start();
 
-$server = getenv('DB_HOST');
-$name = getenv('DB_USER');
-$pass = getenv('DB_PASS');
-$db = getenv('DB_NAME');
+# LOGIN HANDLING
+
+require("../../private/credentials.php");
 
 $user_nick = $_POST['login'];
 $user_pass = $_POST['pass'];
@@ -25,8 +22,8 @@ $row = mysqli_fetch_array($result);
 $error1 = mysqli_num_rows(mysqli_query($connection, "SELECT * FROM users WHERE nickname='$user_nick'")) == 0;
 $error2 = $row[3] != $user_pass;
 
-if ($error1) { header("Location: http://login.jaconn.my?error=1");  exit(); }
-if ($error2) { header("Location: http://login.jaconn.my?error=2");  exit(); }
+if ($error1) { header("Location: https://jaconn.my/login?error=1");  exit(); }
+if ($error2) { header("Location: https://jaconn.my/login?error=2");  exit(); }
 
 
 setcookie('loggedin', 1, [
@@ -49,7 +46,7 @@ setcookie("username", $user_nick, [
 
     $result -> free_result();
     
-    header('Location: http://jaconn.my?loggedin=1');
+    header('Location: https://jaconn.my?loggedin=1');
 }
 else {die;}
 ?>		

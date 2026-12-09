@@ -1,0 +1,8 @@
+<svg version="1.2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+	<defs>
+		<image  width="32" height="32" id="img1" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgAQMAAABJtOi3AAAAAXNSR0IB2cksfwAAAAZQTFRFAAAAAAAApWe5zwAAAAJ0Uk5TAP9bkSK1AAAAcklEQVR4nGNk/M3CwMj+g5GBkf9HZQOjzNP9DowGFxIWMBZMKJjAmLDA4AKEOOAg8QIrgVAC1mFx4oEC0JT7CkDzXgoATbY8wcj4W+EJIwMD3ycgwf4TSDDXAgnG/UCC4QGIKAARFiBCBkTwgQh2EMEMADLXLR1qI2g/AAAAAElFTkSuQmCC"/>
+	</defs>
+	<style>
+	</style>
+	<use id="Warstwa 1" href="#img1" x="0" y="0"/>
+</svg>

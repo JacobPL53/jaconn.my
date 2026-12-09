@@ -1,4 +1,4 @@
-<?php if(!isset($_COOKIE['username'])) { header('Location: http://login.jaconn.my'); }
+<?php if(!isset($_COOKIE['username'])) { header('Location: https://jaconn.my/login'); }
 
 # LOGGING OUT HANDLING
 
@@ -26,7 +26,7 @@ setcookie('user_id', 0, [
 ]);
 unset($_COOKIE['user_id']);
 
-header('Location: http://jaconn.my?loggedout=1');
+header('Location: https://jaconn.my?loggedout=1');
 
 die();
 

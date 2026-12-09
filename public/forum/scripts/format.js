@@ -1,4 +1,4 @@
-italic = document.getElementById("italic");
+/*italic = document.getElementById("italic");
 bold = document.getElementById("bold");
 underline = document.getElementById("underline");
 size = document.getElementById("sizes");
@@ -48,7 +48,7 @@ underline.addEventListener("mousedown", (event) => {
     event.preventDefault(); 
     console.log(start, end);
 })
-*/
+
 size.addEventListener("change", (event) => {
     //OPEN INPUT TO SELECT SIZE
     event.preventDefault(); 

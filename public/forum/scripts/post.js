@@ -1,9 +1,27 @@
-postButton = document.getElementById('submit');
+postButton = document.getElementById('post-button');
 title = document.getElementById('title');
 text = document.getElementById('text');
-submit = document.getElementById('submit');
 closeB = document.getElementById('close');
 formW = document.getElementById('window');
+file = document.getElementById('imgs');
+fileLabel = document.getElementById('file');
+form = document.getElementById('post-a-post');
+
+file.addEventListener('change', (e) => {
+  if (e.target.files[0]) {
+    i = 0
+    Array.from(e.target.files).forEach(() => {
+        
+        newElement = document.createElement("span");
+        newElement.classList.add("sent-file");
+        newElement.innerHTML = e.target.files[i].name;
+          
+        form.insertBefore(newElement, postButton);
+        
+        i++;
+    })
+  }
+});
 
 titleCheck = false;
 textCheck = false;
@@ -26,7 +44,7 @@ text.addEventListener('input', () => {
 
 let postClicked = false;
 
-submit.addEventListener('click', () => {
+postButton.addEventListener('click', () => {
     postClicked = true;
 })
 
