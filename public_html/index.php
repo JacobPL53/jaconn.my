@@ -30,7 +30,7 @@
     </div>
 <?php
     if(isset($_COOKIE['loggedin']) && $_COOKIE['loggedin']==1) { 
-        echo '<div id="vertical"
+        echo '<div id="vertical">
         <div id="upper"><a href="https://jaconn.my/account">'.$_COOKIE['username'].'</a></div>
         <div id="lower"><a href=https://jaconn.my/logout.php>LOG OUT</a></div></div>'; }
     else {

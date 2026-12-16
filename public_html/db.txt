@@ -5,3 +5,4 @@ logging in to database is being used in following files:
 /forum/search.php - search for posts matching the query
 /login/login.php - check for errors and if there are none, log in the user
 /post/index.php - get post info to display
+/user/index.php - get user info to display

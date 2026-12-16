@@ -60,11 +60,15 @@ $created = $row[5];
 </div>-->
 
 <div id="post-window">
-     <div id="post-title">
+     <span id="post-title">
         <?php echo $title; ?>
-     </div>
+     </span>
+     <span id="user-info"><?php echo "<img src='images/pfp.svg' alt='pfp' id='pfp'>$username"; ?></span>
      <div id="post-content">
          <?php echo $text; ?>
+     </div>
+     <div id="post-created">
+         <?php echo $created; ?>
      </div>
 </div>
 <script src="create-post.js"></script>
