@@ -26,7 +26,7 @@ $created = $row[5];
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title><?php echo $_COOKIE['username']; ?>'s post</title>
     <link rel="stylesheet" href="https://jaconn.my/style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap">
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,400,0,0&icon_names=history_edu" />
 </head>
 <body>

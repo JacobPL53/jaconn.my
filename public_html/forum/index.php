@@ -53,7 +53,8 @@ else if(isset($_GET['posted']) && $_GET['posted'] == 2)   { echo "<a href='$href
     <div id="search" class="not-post">
         <form action="search.php" method="post">
             <input type="text" name="searchQuery" id="searchQuery" placeholder="What do you want to search for...">
-            <button type="submit"><img src="images/magnifying.svg" alt="mg" id="mg"></button>
+            <input type="submit" id="mg">
+            <label for="mg" id="mg-label"><img src="images/magnifying.svg" alt="mg" id="mg"></label>
         </form>
     </div>
     <div id="posts" class="not-post">
@@ -118,8 +119,8 @@ else if(isset($_GET['posted']) && $_GET['posted'] == 2)   { echo "<a href='$href
             
             <textarea name="text" id="text"></textarea>
             <input type="file" name="image" accept=".png, .jpeg, .jpg" id="imgs" multiple hidden>
-            <label for="imgs" id="file" class="bottom-button">Add an image</label>
-            <input id="post" name="post" type="submit" class="bottom-button" hidden>
+            <label for="imgs" id="file-label" class="bottom-button">Add an image</label>
+            <input id="post" name="post" type="submit" hidden>
             <label for="post" id="post-button" class="bottom-button">Post</label>
         </form>
     </div>

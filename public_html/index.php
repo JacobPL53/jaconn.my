@@ -14,17 +14,17 @@
 <body>
     <nav>
     <div class="nav">
-        <a class="nav" href="https://jaconn.my">
+        <a href="https://jaconn.my">
             Home Page
         </a>
     </div>
     <div class="nav">
-        <a class="nav" href="https://jaconn.my/forum">
+        <a href="https://jaconn.my/forum">
             Forum
         </a>
     </div>
     <div class="nav">
-        <a class="nav" href="https://jaconn.pages.dev">
+        <a href="https://jaconn.pages.dev">
             TEST2
         </a>
     </div>
